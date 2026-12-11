@@ -6,7 +6,11 @@
 ![Platform](https://img.shields.io/badge/platform-Windows-lightgrey.svg)
 <div align="center">
 <img src="Vertical.png" width="900">
+
+<a href="https://apps.microsoft.com/detail/9NSKJD6DV0KL?mode=full"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="220" alt="Get it from Microsoft"></a>
 </div>
+
+> 🛒 **FreeRange Exam Suite is available only on the [Microsoft Store](https://apps.microsoft.com/detail/9NSKJD6DV0KL?mode=full).** This repository is for information only: it describes the suite and the exam file format, and it contains no downloads.
 
 **FreeRange Exam Suite** is a powerful, lightweight, offline-first desktop suite designed for IT certification exam preparation (Cisco CCNA/CCNP, CompTIA, AWS, Microsoft, etc.). 
 
@@ -40,9 +44,9 @@ The guide covers:
 * how to use it in the Simulator;
 * a troubleshooting table.
 
-**Example files**
+**Example files** (to read, to see how each question type is written)
 
-* [`examples/Exam_Template_All_Types.json`](examples/Exam_Template_All_Types.json): one question of every type (single choice with an exhibit, multiple choice, true/false, fill in the blank, drag & drop, ordering, CLI). It is the best starting point for your own exam.
+* [`examples/Exam_Template_All_Types.json`](examples/Exam_Template_All_Types.json): one question of every type (single choice with an exhibit, multiple choice, true/false, fill in the blank, drag & drop, ordering, CLI).
 * [`Exam_Sample.json`](Exam_Sample.json) and [`Exam_Sample_v3.6.json`](Exam_Sample_v3.6.json): demo exams.
 
 ---
@@ -121,7 +125,7 @@ Both the Simulator and Builder feature a built-in language selection screen upon
 * **Complete Codebase Overhaul**: The underlying application code has been entirely refactored and optimized from the ground up for maximum stability and performance.
 * **Evaluation Engine Fix**: Resolved a critical bug where shuffling options caused incorrect grading for Multiple Choice and list-based answers.
 * **Dynamic UI Translations**: The "Info/About" screen now fully supports dynamic translations based on the user's selected UI language.
-* **Microsoft Store Readiness**: Replaced the legacy installer with a fully compliant MSIX package (`FreeRangeExamSuite_3.6.0.0.msix`), ensuring seamless installation, secure sandboxing, and direct validation through the [Microsoft Store](https://apps.microsoft.com/detail/9NSKJD6DV0KL?hl=it&gl=IT&ocid=pdpshare).
+* **Microsoft Store Readiness**: Replaced the legacy installer with a fully compliant MSIX package (`FreeRangeExamSuite_3.6.0.0.msix`), ensuring seamless installation, secure sandboxing, and direct validation through the [Microsoft Store](https://apps.microsoft.com/detail/9NSKJD6DV0KL?mode=full).
 
 </details>
 
@@ -178,11 +182,9 @@ Both the Simulator and Builder feature a built-in language selection screen upon
 
 ## 📦 Installation & Quick Start
 
-1. Install **FreeRange Exam Suite** from the [Microsoft Store](https://apps.microsoft.com/detail/9NSKJD6DV0KL?hl=it&gl=IT&ocid=pdpshare). Updates are installed automatically.
+1. Install **FreeRange Exam Suite** from the [Microsoft Store](https://apps.microsoft.com/detail/9NSKJD6DV0KL?mode=full). Updates are installed automatically.
 2. Launch **FreeRange Exam Simulator** or **FreeRange Exam Builder** from the Start Menu.
-3. In the Simulator, open [`examples/Exam_Template_All_Types.json`](examples/Exam_Template_All_Types.json) and click **START EXAM**.
-
-Older installers are available in the [Releases](../../releases) section.
+3. Create your first exam with the Builder (see the [Exam File Guide](docs/EXAM_JSON_GUIDE.md)), then open it in the Simulator and click **START EXAM**.
 
 ---
 

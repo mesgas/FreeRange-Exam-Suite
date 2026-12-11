@@ -21,11 +21,12 @@ Descrive il formato JSON di FreeRange accettato dalle versioni **3.6 e successiv
 
 ## 1. Per iniziare subito
 
-1. Scarica [`examples/Exam_Template_All_Types.json`](../examples/Exam_Template_All_Types.json): contiene un esempio di ogni tipo di domanda.
-2. Apri **FreeRange Exam Simulator** e trascina il file nella pagina di configurazione (oppure clicca **Sfoglia...**).
-3. Scegli **Modalità Esame** o **Modalità Studio** e clicca **INIZIA ESAME**.
+1. Installa **FreeRange Exam Suite** dal [Microsoft Store](https://apps.microsoft.com/detail/9NSKJD6DV0KL?mode=full).
+2. Apri **FreeRange Exam Builder**, clicca **Nuovo**, aggiungi le domande (vedi la [sezione 2.1](#21-con-freerange-exam-builder-consigliato)) e **Salva** l'esame.
+3. Apri **FreeRange Exam Simulator** e trascina il file nella pagina di configurazione (oppure clicca **Sfoglia...**).
+4. Scegli **Modalità Esame** o **Modalità Studio** e clicca **INIZIA ESAME**.
 
-Per creare il tuo esame, apri lo stesso file in **FreeRange Exam Builder**, modifica le domande e salvalo con un nuovo nome.
+Per vedere come si scrive in JSON ogni tipo di domanda, leggi la [sezione 4](#4-tipi-di-domanda) o il file d'esempio [`examples/Exam_Template_All_Types.json`](../examples/Exam_Template_All_Types.json).
 
 ---
 
