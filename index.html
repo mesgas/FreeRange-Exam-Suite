@@ -161,25 +161,26 @@
             </div>
             
             <div class="badges">
-                <img src="https://img.shields.io/badge/version-3.6.0.0-blue.svg" alt="Version">
-                <img src="https://img.shields.io/badge/security-100%25_Offline_/_Air--Gapped-green.svg" alt="Security">
+                <img src="https://img.shields.io/badge/version-4.0-blue.svg" alt="Version">
+                <img src="https://img.shields.io/badge/privacy-Offline--first_/_No_telemetry-green.svg" alt="Privacy">
                 <img src="https://img.shields.io/badge/languages-7_Supported-orange.svg" alt="Languages">
                 <img src="https://img.shields.io/badge/platform-Windows-lightgrey.svg" alt="Platform">
             </div>
             
             <h1>FreeRange Exam Suite</h1>
-            <p class="subtitle">Master Your Certifications (Completely Offline)</p>
-            <a href="https://github.com/mesgas/FreeRange-Exam-Suite/releases/latest" class="btn">Download v3.6.0.0 (EXE)</a>
+            <p class="subtitle">Master Your Certifications (Offline-first)</p>
+            <a href="https://apps.microsoft.com/detail/9NSKJD6DV0KL?mode=full" class="btn">Get v4.0 on the Microsoft Store</a>
+            <p><small>Available only on the Microsoft Store. This site is for information only and contains no downloads.</small></p>
         </header>
 
         <section>
             <h2>✨ Overview</h2>
-            <p><strong>FreeRange Exam Suite</strong> is a powerful, lightweight, and fully offline desktop suite designed for IT certification exam preparation (Cisco CCNA/CCNP, CompTIA, AWS, Microsoft, etc.).</p>
+            <p><strong>FreeRange Exam Suite</strong> is a powerful, lightweight, offline-first desktop suite designed for IT certification exam preparation (Cisco CCNA/CCNP, CompTIA, AWS, Microsoft, etc.).</p>
             <div class="highlight">
                 <p>The suite consists of two standalone applications:</p>
                 <ul>
                     <li><strong>FreeRange Exam Simulator:</strong> An interactive exam environment featuring realistic exam mechanics, timer controls, detailed topic statistics, and instant answer reviews.</li>
-                    <li><strong>FreeRange Exam Builder:</strong> A visual GUI generator allowing users to create, edit, and export custom exam files in JSON format without writing a single line of code.</li>
+                    <li><strong>FreeRange Exam Builder:</strong> A visual editor to create, edit, check and export custom exam files without writing a single line of code. See the <a href="#exam-file-guide">Exam File Guide</a>.</li>
                 </ul>
             </div>
             
@@ -220,10 +221,18 @@
         </section>
 
         <section>
-            <h2>📄 Exam JSON File Specification</h2>
-            <p>The FreeRange Exam Suite uses standard JSON files to load exam questions, properties, and exhibits. This document outlines the schema specification and provides examples for all supported question types.</p>
-            
+            <h2 id="exam-file-guide">📘 Exam File Guide</h2>
+            <p>Everything you need to create an exam file and practise with it: the JSON structure with an example for every question type, images, scoring, the Builder, Excel import, the AI generator and a troubleshooting table.</p>
+            <div class="highlight">
+                <ul>
+                    <li>🇬🇧 <a href="https://github.com/mesgas/FreeRange-Exam-Suite/blob/main/docs/EXAM_JSON_GUIDE.md"><strong>Exam File Guide (English)</strong></a></li>
+                    <li>🇮🇹 <a href="https://github.com/mesgas/FreeRange-Exam-Suite/blob/main/docs/GUIDA_JSON_ESAME.md"><strong>Guida ai file d'esame (Italiano)</strong></a></li>
+                    <li>📄 <a href="https://github.com/mesgas/FreeRange-Exam-Suite/blob/main/examples/Exam_Template_All_Types.json">Example with one question of every type</a></li>
+                </ul>
+            </div>
+
             <h3>🛠️ General Schema Overview</h3>
+            <p>An exam file contains <code>Properties</code> (exam settings) and a <code>Questions</code> list. <code>TimeLimit</code> is in minutes; <code>Passmark</code> is out of 1000.</p>
             <pre><code>{
   "Properties": {
     "Title": "Exam Title",
@@ -231,26 +240,41 @@
     "TimeLimit": 60,
     "Passmark": 700
   },
-  "Sections": [
+  "Questions": [
     {
-      "Title": "General",
-      "Questions": [ /* Array of Question Objects */ ]
+      "Id": 1,
+      "Topic": "Networking",
+      "Text": "Which device forwards packets between different networks?",
+      "Options": [
+        { "Alphabet": "A", "Text": "Switch" },
+        { "Alphabet": "B", "Text": "Router" }
+      ],
+      "Answer": "B",
+      "Explanation": "Routers forward packets between networks."
     }
   ]
 }</code></pre>
+            <ul>
+                <li><strong>Single choice:</strong> <code>Options</code> + <code>"Answer": "B"</code></li>
+                <li><strong>Multiple choice:</strong> <code>"IsMultipleChoice": true</code> + <code>"Answers": ["A", "C"]</code> (never <code>"AC"</code>)</li>
+                <li><strong>Fill in the blank:</strong> <code>"IsFillInTheBlank": true</code>, one <code>___</code> per blank, <code>"Answers": ["443", "DHCP|Dynamic Host Configuration Protocol"]</code></li>
+                <li><strong>Drag &amp; drop:</strong> <code>"IsDragAndDrop": true</code> + <code>Draggables</code> + <code>Targets</code> (<code>Label</code> + <code>Answer</code>)</li>
+                <li><strong>CLI simulation:</strong> <code>"IsCli": true</code> + <code>"CliEnv": "cisco_router"</code> + <code>Answers</code> with the required commands</li>
+                <li><strong>Exhibit (any type):</strong> <code>"ImageBytes": "&lt;Base64 PNG/JPG&gt;"</code></li>
+            </ul>
 
             <h3>🤖 AI JSON Generator Prompt</h3>
-            <p>Convert your PDF dumps automatically using AI (ChatGPT, Claude, Gemini) with this optimized prompt!</p>
+            <p>Turn your own study notes, course slides or questions into a FreeRange exam file with an AI assistant (Claude, ChatGPT, Gemini...). FreeRange Exam Builder 4.0 also has this built in: click <strong>Generate with AI</strong>.</p>
             
             <details>
                 <summary>Click to expand and copy the AI Prompt</summary>
                 <br>
                 <pre style="white-space: pre-wrap;">You are an expert IT certification instructor and a strict JSON data converter.
-I will provide you with raw text extracted from certification exam dumps. Your task is to convert these questions into a COMPLETE, valid JSON file compatible with the FreeRange Exam Suite.
+I will provide you with my study material (notes, course text or my own questions). Your task is to turn it into a COMPLETE, valid JSON exam file compatible with FreeRange Exam Suite. If the material contains questions, convert them; otherwise write new practice questions that test the material.
 
-You MUST generate a brief, accurate explanation for the correct answer in the `Explanation` field for every question.
+You MUST write a brief, accurate explanation of the correct answer in the `Explanation` field of every question, and a short `Topic` for every question.
 
-**CRITICAL RULE**: The output MUST be a single, complete JSON object following this exact structure. Place all the converted questions inside the `"Questions"` array. Choose ONE of the specific question templates for each question based on its type. Do NOT mix fields between types.
+**CRITICAL RULE**: The output MUST be a single, complete JSON object following this exact structure. Place all the questions inside the `"Questions"` array and number the `Id` fields 1, 2, 3... Choose ONE of the templates for each question based on its type. Do NOT mix fields between types.
 
 {
   "Properties": {
@@ -259,87 +283,81 @@ You MUST generate a brief, accurate explanation for the correct answer in the `E
     "TimeLimit": 120,
     "Passmark": 800
   },
-  "Sections": [
+  "Questions": [
+
+    // TEMPLATE 1: SINGLE CHOICE (exactly one correct answer)
     {
-      "Title": "General Knowledge",
-      "Questions": [
+      "Id": 1,
+      "Topic": "Infer short category",
+      "Text": "Question text here?",
+      "Options": [
+        { "Alphabet": "A", "Text": "First option" },
+        { "Alphabet": "B", "Text": "Second option" },
+        { "Alphabet": "C", "Text": "Third option" },
+        { "Alphabet": "D", "Text": "Fourth option" }
+      ],
+      "Answer": "A",
+      "Explanation": "Explanation of why A is correct."
+    },
 
-        // TEMPLATE 1: SINGLE CHOICE
-        {
-          "Id": 1,
-          "Topic": "Infer short category",
-          "Text": "Question text here?",
-          "IsMultipleChoice": false,
-          "Answer": "A",
-          "Options": [
-            { "Alphabet": "A", "Text": "First option" },
-            { "Alphabet": "B", "Text": "Second option" }
-          ],
-          "Explanation": "Generated explanation of why A is correct."
-        },
+    // TEMPLATE 2: MULTIPLE CHOICE (2 or more correct answers)
+    {
+      "Id": 2,
+      "Topic": "Infer short category",
+      "Text": "Which TWO statements are true? (Choose two.)",
+      "IsMultipleChoice": true,
+      "Options": [
+        { "Alphabet": "A", "Text": "First option" },
+        { "Alphabet": "B", "Text": "Second option" },
+        { "Alphabet": "C", "Text": "Third option" },
+        { "Alphabet": "D", "Text": "Fourth option" }
+      ],
+      "Answers": ["A", "C"],
+      "Explanation": "Explanation of why A and C are correct."
+    },
 
-        // TEMPLATE 2: MULTIPLE CHOICE (2 or more correct answers)
-        {
-          "Id": 2,
-          "Topic": "Infer short category",
-          "Text": "Select two protocols:",
-          "IsMultipleChoice": true,
-          "Answers": ["A", "C"],
-          "Options": [
-            { "Alphabet": "A", "Text": "First option" },
-            { "Alphabet": "B", "Text": "Second option" },
-            { "Alphabet": "C", "Text": "Third option" }
-          ],
-          "Explanation": "Generated explanation of why A and C are correct."
-        },
+    // TEMPLATE 3: DRAG AND DROP (matching or ordering)
+    // Every target Answer must be IDENTICAL to one of the Draggables.
+    {
+      "Id": 3,
+      "Topic": "Infer short category",
+      "Text": "Match each item to its category.",
+      "IsDragAndDrop": true,
+      "Draggables": ["Item 1", "Item 2", "Unused distractor"],
+      "Targets": [
+        { "Label": "Category 1", "Answer": "Item 1" },
+        { "Label": "Category 2", "Answer": "Item 2" }
+      ],
+      "Explanation": "Explanation of the matching logic."
+    },
 
-        // TEMPLATE 3: DRAG AND DROP (Matching / Ordering)
-        {
-          "Id": 3,
-          "Topic": "Infer short category",
-          "Text": "Match the items to their layers.",
-          "IsDragAndDrop": true,
-          "Draggables": [
-            "Item 1",
-            "Item 2",
-            "Unused Distractor"
-          ],
-          "Targets": [
-            { "Label": "Drop Zone 1", "Answer": "Item 1" },
-            { "Label": "Drop Zone 2", "Answer": "Item 2" }
-          ],
-          "Explanation": "Generated explanation of the matching logic."
-        },
-
-        // TEMPLATE 4: FILL IN THE BLANK
-        // (Replace the missing words in the Text with exactly three underscores ___)
-        {
-          "Id": 4,
-          "Topic": "Infer short category",
-          "Text": "The protocol is ___ and the port is ___.",
-          "IsFillInTheBlank": true,
-          "Blanks": [
-            "HTTP",
-            "80"
-          ],
-          "Explanation": "Generated explanation for the blanks."
-        }
-
-      ]
+    // TEMPLATE 4: FILL IN THE BLANK
+    // Write exactly three underscores ___ for each missing word, and one answer per blank in the same order.
+    // Separate accepted alternatives with | (for example "HTTP|Hypertext Transfer Protocol").
+    {
+      "Id": 4,
+      "Topic": "Infer short category",
+      "Text": "The protocol is ___ and the port is ___.",
+      "IsFillInTheBlank": true,
+      "Answers": ["HTTP|Hypertext Transfer Protocol", "80"],
+      "Explanation": "Explanation for the blanks."
     }
+
   ]
 }
 
 **STRICT OUTPUT CONSTRAINTS:**
-1. Output ONLY valid, parsable JSON.
+1. Output ONLY valid, parsable JSON, without the `//` comment lines shown above.
 2. The output MUST start with `{ "Properties":` and end with the closing `}` of the root object.
-3. Escape all quotes inside strings properly (`"`).
-4. Do NOT output any markdown formatting (do not use code blocks). Start directly with `{` and end with `}`.</pre>
+3. Escape all quotes inside strings properly (`\"`).
+4. Write multiple-choice answers as a list of letters (`["A", "C"]`), never joined together (`"AC"`).
+5. Do NOT output any markdown formatting (do not use code blocks). Start directly with `{` and end with `}`.</pre>
             </details>
+            <p><small>⚠️ Use only material you have the right to use. Real exam questions are protected by the certification vendors' confidentiality agreements.</small></p>
         </section>
 
         <footer>
-            <p><strong>🔒 Security & Privacy:</strong> 100% Offline (Air-Gapped Native). Zero outbound network calls.</p>
+            <p><strong>🔒 Security &amp; Privacy:</strong> Offline-first. No telemetry and no background connections. The optional AI question generator contacts the Anthropic API only when you use it, with your own key.</p>
             <p>&copy; 2026 Mario Messina (mesgas). All rights reserved.</p>
             <p><small>FreeRange Exam Suite™, FreeRange Exam Simulator™, and FreeRange Exam Builder™ are trademarks of mesgas. All other trademarks belong to their respective owners.</small></p>
         </footer>

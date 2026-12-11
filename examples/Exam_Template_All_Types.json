@@ -1,0 +1,204 @@
+{
+  "Properties": {
+    "Title": "FreeRange - Template with all question types",
+    "ExamCode": "TEMPLATE-01",
+    "TimeLimit": 15,
+    "Passmark": 700,
+    "Format": "FreeRange (JSON)"
+  },
+  "Questions": [
+    {
+      "IsMultipleChoice": false,
+      "IsFillInTheBlank": false,
+      "IsDragAndDrop": false,
+      "IsCli": false,
+      "Id": 1,
+      "Topic": "Networking",
+      "Text": "Refer to the exhibit. Which IP address should PC1 use as its default gateway?",
+      "Options": [
+        {
+          "Alphabet": "A",
+          "Text": "192.168.1.10"
+        },
+        {
+          "Alphabet": "B",
+          "Text": "192.168.1.1"
+        },
+        {
+          "Alphabet": "C",
+          "Text": "192.168.1.255"
+        },
+        {
+          "Alphabet": "D",
+          "Text": "192.168.1.0"
+        }
+      ],
+      "Answer": "B",
+      "ImageBytes": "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",
+      "Explanation": "The default gateway is the router interface on the same subnet as the PC: 192.168.1.1."
+    },
+    {
+      "IsMultipleChoice": true,
+      "IsFillInTheBlank": false,
+      "IsDragAndDrop": false,
+      "IsCli": false,
+      "Id": 2,
+      "Topic": "Security",
+      "Text": "Which TWO protocols encrypt the traffic they carry? (Choose two.)",
+      "Options": [
+        {
+          "Alphabet": "A",
+          "Text": "HTTPS"
+        },
+        {
+          "Alphabet": "B",
+          "Text": "Telnet"
+        },
+        {
+          "Alphabet": "C",
+          "Text": "SSH"
+        },
+        {
+          "Alphabet": "D",
+          "Text": "FTP"
+        }
+      ],
+      "Answers": [
+        "A",
+        "C"
+      ],
+      "Explanation": "HTTPS and SSH encrypt the session; Telnet and FTP send data in clear text."
+    },
+    {
+      "IsMultipleChoice": false,
+      "IsFillInTheBlank": false,
+      "IsDragAndDrop": false,
+      "IsCli": false,
+      "Id": 3,
+      "Topic": "Security",
+      "Text": "True or False: a firewall alone protects a network from every type of attack.",
+      "Options": [
+        {
+          "Alphabet": "A",
+          "Text": "True"
+        },
+        {
+          "Alphabet": "B",
+          "Text": "False"
+        }
+      ],
+      "Answer": "B",
+      "Explanation": "A firewall is only one layer of defense. A True/False question is written as a single choice with two options."
+    },
+    {
+      "IsMultipleChoice": false,
+      "IsFillInTheBlank": true,
+      "IsDragAndDrop": false,
+      "IsCli": false,
+      "Id": 4,
+      "Topic": "Services",
+      "Text": "HTTPS uses TCP port ___ by default, and DNS uses port ___.",
+      "Answers": [
+        "443",
+        "53"
+      ],
+      "Explanation": "One answer for each ___ placeholder, in the same order."
+    },
+    {
+      "IsMultipleChoice": false,
+      "IsFillInTheBlank": true,
+      "IsDragAndDrop": false,
+      "IsCli": false,
+      "Id": 5,
+      "Topic": "Services",
+      "Text": "The protocol that automatically assigns IP addresses to hosts is ___.",
+      "Answers": [
+        "DHCP|Dynamic Host Configuration Protocol"
+      ],
+      "Explanation": "Alternatives separated by | are all accepted (the comparison ignores upper/lower case)."
+    },
+    {
+      "IsMultipleChoice": false,
+      "IsFillInTheBlank": false,
+      "IsDragAndDrop": true,
+      "IsCli": false,
+      "Id": 6,
+      "Topic": "Services",
+      "Text": "Match each protocol to its default port. Not all protocols are used.",
+      "Draggables": [
+        "SSH",
+        "DNS",
+        "HTTPS",
+        "SMTP"
+      ],
+      "Targets": [
+        {
+          "Label": "TCP 22",
+          "Answer": "SSH"
+        },
+        {
+          "Label": "UDP/TCP 53",
+          "Answer": "DNS"
+        },
+        {
+          "Label": "TCP 443",
+          "Answer": "HTTPS"
+        }
+      ],
+      "Explanation": "SMTP is a distractor: it is listed among the items but is not the answer of any target."
+    },
+    {
+      "IsMultipleChoice": false,
+      "IsFillInTheBlank": false,
+      "IsDragAndDrop": true,
+      "IsCli": false,
+      "Id": 7,
+      "Topic": "Procedures",
+      "Text": "Place the four DHCP messages in the order in which they are exchanged.",
+      "Draggables": [
+        "Request",
+        "Discover",
+        "Acknowledge",
+        "Offer"
+      ],
+      "Targets": [
+        {
+          "Label": "Step 1",
+          "Answer": "Discover"
+        },
+        {
+          "Label": "Step 2",
+          "Answer": "Offer"
+        },
+        {
+          "Label": "Step 3",
+          "Answer": "Request"
+        },
+        {
+          "Label": "Step 4",
+          "Answer": "Acknowledge"
+        }
+      ],
+      "Explanation": "DORA: Discover, Offer, Request, Acknowledge. Ordering questions use step labels as targets."
+    },
+    {
+      "IsMultipleChoice": false,
+      "IsFillInTheBlank": false,
+      "IsDragAndDrop": false,
+      "IsCli": true,
+      "Id": 8,
+      "Topic": "Device configuration",
+      "CliEnv": "cisco_router",
+      "Text": "Set the router hostname to R1, assign 192.168.1.1/24 to GigabitEthernet0/0 and enable the interface.",
+      "Answers": [
+        "enable",
+        "configure terminal",
+        "hostname R1",
+        "interface GigabitEthernet0/0",
+        "ip address 192.168.1.1 255.255.255.0",
+        "no shutdown"
+      ],
+      "Explanation": "Write the commands in full form: abbreviations typed by the student (conf t, int g0/0, no shut) are expanded automatically."
+    }
+  ]
+}
