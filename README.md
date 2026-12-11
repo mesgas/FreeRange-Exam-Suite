@@ -135,46 +135,32 @@ Both the Simulator and Builder feature a built-in language selection screen upon
 
 <div align="center">
 
-### 🚀 Simulator in Action
-| Exam Setup | Drag & Drop Mechanics |
+### 🚀 Exam Simulator
+| Exam Setup & Progress | Exam Simulation |
 | :---: | :---: |
-| <img src="screenshots/FreeRange%20Exam%20Suite%20(1).png" width="400"> | <img src="screenshots/FreeRange%20Exam%20Suite%20(3).png" width="400"> |
+| <a href="screenshots/01_setup_progress.png"><img src="screenshots/01_setup_progress.png" width="420"></a> | <a href="screenshots/02_exam_question.png"><img src="screenshots/02_exam_question.png" width="420"></a> |
+| <sub>Pick your exam and track your progress: score chart, mastery and topics to strengthen.</sub> | <sub>Realistic simulation with timer, question grid and text zoom.</sub> |
 
-| Fill-in-the-Blank Questions | Exam Results & Analytics |
+| Exhibits | Drag & Drop (dark theme) |
 | :---: | :---: |
-| <img src="screenshots/FreeRange%20Exam%20Suite%20(2).png" width="400"> | <img src="screenshots/FreeRange%20Exam%20Suite%20(8).png" width="400"> |
+| <a href="screenshots/03_exhibit.png"><img src="screenshots/03_exhibit.png" width="420"></a> | <a href="screenshots/04_drag_and_drop_dark.png"><img src="screenshots/04_drag_and_drop_dark.png" width="420"></a> |
+| <sub>Questions with exhibits, just like the real exam.</sub> | <sub>Drag and drop questions, shown here with the dark theme.</sub> |
 
-| Mistakes Report | Single Choice Exhibit |
+| CLI Simulation | Subnet Calculator |
 | :---: | :---: |
-| <img src="screenshots/FreeRange%20Exam%20Suite%20(10).png" width="400"> | <img src="screenshots/FreeRange%20Exam%20Suite%20(5).png" width="400"> |
+| <a href="screenshots/05_cli_simulation_dark.png"><img src="screenshots/05_cli_simulation_dark.png" width="420"></a> | <a href="screenshots/06_subnet_calculator_dark.png"><img src="screenshots/06_subnet_calculator_dark.png" width="420"></a> |
+| <sub>Simulated CLI terminal: configure routers and switches by typing commands.</sub> | <sub>Subnet calculator and converter always at hand.</sub> |
 
-| Multiple Choice | Review Grid |
+| Study Mode | Results Dashboard |
 | :---: | :---: |
-| <img src="screenshots/FreeRange%20Exam%20Suite%20(4).png" width="400"> | <img src="screenshots/FreeRange%20Exam%20Suite%20(6).png" width="400"> |
+| <a href="screenshots/07_study_mode_reveal.png"><img src="screenshots/07_study_mode_reveal.png" width="420"></a> | <a href="screenshots/08_results_dashboard.png"><img src="screenshots/08_results_dashboard.png" width="420"></a> |
+| <sub>Study mode: instant solution and explanation, with ruled-out options crossed out by right-click.</sub> | <sub>Results by topic, time analysis, mistake review and PDF report.</sub> |
 
-<br>
-
-### 🛠️ Exam Builder Engine
-| Builder Interface | Question Editor & DND Setup |
+### 🛠️ Exam Builder
+| Exam Builder | AI Question Generator |
 | :---: | :---: |
-| <img src="screenshots/FreeRange%20Exam%20Suite%20(11).png" width="400"> | <img src="screenshots/FreeRange%20Exam%20Suite%20(14).png" width="400"> |
-
-| Exhibit Attachment & Preview | Fill-in-the-blank |
-| :---: | :---: |
-| <img src="screenshots/FreeRange%20Exam%20Suite%20(15).png" width="400"> | <img src="screenshots/FreeRange%20Exam%20Suite%20(13).png" width="400"> |
-
-<br>
-
-<details>
-<summary><b>🔍 Click here to view all screenshots in full detail (Images 9 & 10)</b></summary>
-<br>
-
-<p align="center">
-  <img src="screenshots/FreeRange%20Exam%20Suite%20(9).png" width="80%"><br><br>
-  <img src="screenshots/FreeRange%20Exam%20Suite%20(10).png" width="80%">
-</p>
-
-</details>
+| <a href="screenshots/09_builder_editor.png"><img src="screenshots/09_builder_editor.png" width="420"></a> | <a href="screenshots/10_builder_ai_generator_dark.png"><img src="screenshots/10_builder_ai_generator_dark.png" width="420"></a> |
+| <sub>FreeRange Builder: create exams with a visual editor and a quality check.</sub> | <sub>Generate questions with AI from a PDF or your notes and pick the ones to add.</sub> |
 
 </div>
 
